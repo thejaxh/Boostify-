@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boostify – Instagram Growth Tips</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* Intro */
+  #intro {
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fdf6e3; /* Light intro background */
+    z-index:9999;
+    overflow:hidden;
+  }
+
+  .intro-text {
+    font-size:2.5em;
+    font-weight:bold;
+    color:#007bff;
+    opacity:0;
+    animation: fadeIn 1s ease forwards;
+  }
+
+  .dot {
+    color:#007bff;
+    animation: blink 1s infinite;
+  }
+
+  @keyframes fadeIn {
+    from { opacity:0; transform:translateY(20px); }
+    to { opacity:1; transform:translateY(0); }
+  }
+
+  @keyframes fadeOut {
+    from { opacity:1; transform:translateY(0); }
+    to { opacity:0; transform:translateY(-20px); }
+  }
+
+  @keyframes blink {
+    0%, 50%, 100% { opacity:1; }
+    25%, 75% { opacity:0; }
+  }
+
+  /* Header */
+  header {
+    padding: 40px 20px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 2.5em;
+    color: #10a37f;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    font-size: 1.2em;
+    color: #ccc;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  /* Language toggle */
+  .lang-toggle {
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .lang-toggle button {
+    background: #10a37f;
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    margin: 0 5px;
+    transition: 0.3s;
+  }
+
+  .lang-toggle button.active {
+    background: #f58529;
+  }
+
+  /* Tips */
+  .tip {
+    background: #111;
+    border-left: 6px solid #10a37f;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 8px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+  }
+
+  .tip.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .tip h2 {
+    color: #f58529;
+    margin-bottom: 10px;
+  }
+
+  .tip p {
+    margin: 10px 0;
+  }
+
+  .highlight {
+    background: linear-gradient(90deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+  }
+
+  footer {
+    margin: 40px 0;
+    text-align: center;
+    font-size: 0.9em;
+  }
+
+  footer a {
+    color: #10a37f;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  #tips-container {
+    display: none; /* Hidden until intro finishes */
+    padding-bottom: 40px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Intro -->
+<div id="intro">
+  <h1 class="intro-text" id="introText">Boostify</h1>
+</div>
+
+<!-- Main content -->
+<div id="tips-container">
+
+  <header>
+    <h1>🚀 Boostify – Instagram Growth Tips</h1>
+    <p>Learn 5 essential tips to grow your Instagram organically, explained in English and Malayalam.</p>
+  </header>
+
+  <!-- Language toggle -->
+  <div class="lang-toggle">
+    <button id="englishBtn" class="active">English</button>
+    <button id="malayalamBtn">മലയാളം</button>
+  </div>
+
+  <!-- Tips English -->
+  <div id="tips-en">
+    <div class="tip">
+      <h2>Tip 1: SEO Captions</h2>
+      <p>Many creators think only video quality matters, but that’s not enough. Instagram works like a search engine — if your caption doesn’t explain what your reel is about, people won’t find it. Adding 2–3 relevant keywords naturally in your caption helps Instagram understand your content and show it to the right audience.</p>
+      <p><strong>Example:</strong> Instead of “Beautiful café day 😍”, write “Exploring the best cafés in Kochi – perfect for coffee lovers.”</p>
+      <p><strong>Why:</strong> SEO captions tell Instagram exactly what your content is about.</p>
+      <p><strong>How:</strong> Add a few keywords naturally, keep it readable, and match the content of the reel.</p>
+      <p><strong>Result:</strong> Your reel appears in searches → gets more views → grows organically beyond your followers.</p>
+    </div>
+
+    <div class="tip">
+      <h2>Tip 2: Warm Up Your Account</h2>
+      <p>Many creators notice their reel gets stuck at low views despite having good content. One hidden reason is that Instagram doesn’t favor inactive accounts. Before posting a reel, engage with your account for a few minutes — reply to old comments, answer DMs, like or comment on other posts. This tells Instagram that your account is active and ready for distribution.</p>
+      <p><strong>Why:</strong> Active accounts are rewarded with more visibility and reach.</p>
+      <p><strong>How:</strong> Spend 10–15 minutes engaging before uploading your reel.</p>
+      <p><strong>Result:</strong> Instagram pushes your reel to a wider audience → higher initial views → better chances to go viral.</p>
+    </div>
+
+    <div class="tip">
+      <h2>Tip 3: Perfect Time to Post</h2>
+      <p>Posting a great reel at the wrong time is like opening a shop when no customers are around. The first few minutes of a reel determine whether it will take off. Use Instagram’s Professional Dashboard → Audience Insights → Most Active Times to find when your audience is online.</p>
+      <p><strong>Why:</strong> Early engagement tells Instagram your content is worth promoting.</p>
+      <p><strong>How:</strong> Check “Most Active Times” and schedule your post accordingly. Avoid posting when your audience is offline.</p>
+      <p><strong>Result:</strong> Higher first impressions → better chance for reels to go viral.</p>
+    </div>
+
+    <div class="tip">
+      <h2>Tip 4: Use Instagram’s Own Edit Tools</h2>
+      <p>Instagram prefers reels made using its own editing tools. Reels fully edited in external apps may not get the same push. Use at least some Instagram-native features like captions, text, stickers, effects, or trending music. Even a small addition inside Instagram can boost distribution.</p>
+      <p><strong>Why:</strong> Instagram promotes content created within its app.</p>
+      <p><strong>How:</strong> Add final touches like captions, text, stickers, or effects inside Instagram, even if the main editing is external.</p>
+      <p><strong>Result:</strong> Higher chance to appear on the Explore Page → more reach and engagement.</p>
+    </div>
+
+    <div class="tip">
+      <h2>Tip 5: Don’t Rely on Hashtags</h2>
+      <p>Many creators think hashtags automatically increase views. But even Instagram CEO Adam Mosseri has said that hashtags no longer directly boost reach. Use only 3–5 relevant hashtags and focus on SEO captions, watch time, and engagement. Quality content matters more than quantity of hashtags.</p>
+      <p><strong>Why:</strong> Hashtags only categorize content, they don’t guarantee reach.</p>
+      <p><strong>How:</strong> Use context-specific hashtags sparingly. Focus on captions and content quality.</p>
+      <p><strong>Result:</strong> Reels grow from watch time, saves, and engagement, not from 30 random hashtags.</p>
+    </div>
+
+    <div class="highlight">
+      🔑 Need powerful captions & SEO keywords? Follow <a href="https://instagram.com/thejaxxhh" target="_blank">instagram</a> and DM “caption” to get help!
+    </div>
+  </div>
+
+  <!-- Tips Malayalam -->
+  <div id="tips-ml" style="display:none;">
+    <div class="tip">
+      <h2>ടിപ്പ് 1: SEO Captions</h2>
+      <p>പലർക്കും തോന്നുന്നത് video quality മാത്രം വേണ്ടത്രം ആണ്. പക്ഷേ സത്യം — Instagram search പോലെ പ്രവർത്തിക്കുന്നു. Captionil content explain ചെയ്യാത്തവ reels searchil കാണിക്കപ്പെടില്ല. Captionil 2–3 relevant keywords ചേർക്കുക, Instagram content മനസ്സിലാക്കും, ശരിയായ audience കാണിക്കും.</p>
+      <p><strong>ഉദാഹരണം:</strong> “Beautiful café day 😍” എന്നതിനുപകരം “Exploring the best cafés in Kochi – coffee loversinu perfect.”</p>
+      <p><strong>എന്തുകൊണ്ട്:</strong> SEO captions Instagramkku content മനസ്സിലാക്കാൻ സഹായിക്കുന്നു.</p>
+      <p><strong>എങ്ങനെ:</strong> 2–3 keywords സ്വാഭാവികമായി ചേർക്കുക, readable ആക്കുക.</p>
+      <p><strong>ഫലം:</strong> Reels searchil കാണിക്കും → views കൂട്ടും → followersinu പുറത്തേക്കും growth.</p>
+    </div>
+
+    <div class="tip">
+      <h2>ടിപ്പ് 2: Warm Up Your Account</h2>
+      <p>പല content നന്നായിരുന്നാലും ചില creators നോക്കുമ്പോൾ reels കുറഞ്ഞ views കൊണ്ട് തന്നെ നിർത്തപ്പെടുന്നത് കാണാം. കാരണം inactive accounts Instagram അധികം support ചെയ്യുന്നില്ല. Reels post ചെയ്യുന്നതിന് മുൻപ് 10–15 minutes account engage ചെയ്യുക — പഴയ comments reply ചെയ്യുക, DMs answer ചെയ്യുക, liked posts അല്ലെങ്കിൽ comment ചെയ്യുക. ഇത് Instagram കാണിക്കും നിങ്ങൾ active ആയി account ഉപയോഗിക്കുന്നു എന്ന്.</p>
+      <p><strong>എന്തുകൊണ്ട്:</strong> Active accounts കൂടുതൽ visibility & reach ലഭിക്കും.</p>
+      <p><strong>എങ്ങനെ:</strong> 10–15 minutes account engage ചെയ്യുക post ചെയ്യുന്നതിനു മുൻപ്.</p>
+      <p><strong>ഫലം:</strong> Instagram നിങ്ങളുടെ reel വലിയ audience ൽ push ചെയ്യും → initial views ഉയരും → viral ആയേക്കാനുള്ള അവസരം കൂടും.</p>
+    </div>
+
+    <div class="tip">
+      <h2>ടിപ്പ് 3: Perfect Time to Post</h2>
+      <p>വളരെ നല്ല reel തെറ്റായ സമയത്ത് post ചെയ്യുന്നത് customer ഇല്ലാത്ത shop തുറക്കുന്നതുപോലെ ആണ്. Reels ആദ്യ few minutes determine ചെയ്യും viral ആയേക്കാമോ എന്നത്. Instagram Professional Dashboard → Audience Insights → Most Active Times നോക്കുക audience എപ്പോൾ online ആണെന്ന് കാണാൻ.</p>
+      <p><strong>എന്തുകൊണ്ട്:</strong> Early engagement Instagram കാണിക്കും content promote ചെയ്യാൻ വരുത്താൻ.</p>
+      <p><strong>എങ്ങനെ:</strong> Most Active Times ചിട്ടയായ് നോക്കുക, audience offline ആയ സമയത്ത് post avoid ചെയ്യുക.</p>
+      <p><strong>ഫലം:</strong> First impressions ഉയരും → reels viral ആവാനുള്ള സാധ്യത കൂടുതലാകും.</p>
+    </div>
+
+    <div class="tip">
+      <h2>ടിപ്പ് 4: Use Instagram’s Own Edit Tools</h2>
+      <p>Instagram കാണിക്കുന്നത് reels native tools ഉപയോഗിച്ച് edit ചെയ്തത് ആണ്. External apps ല് edit ചെയ്ത reels ന് തുല്യ support ലഭിക്കില്ല. Captions, text, stickers, effects, trending music എന്നിവ Instagram-ൽ add ചെയ്യുക. ചെറിയ addition ആയാലും distribution boost ചെയ്യും.</p>
+      <p><strong>എന്തുകൊണ്ട്:</strong> Instagram promotes content created within its app.</p>
+      <p><strong>എങ്ങനെ:</strong> Main editing external ആയാലും final touches Instagram native tools ഉപയോഗിച്ച് add ചെയ്യുക.</p>
+      <p><strong>ഫലം:</strong> Explore Page ൽ കാണാൻ സാധ്യത കൂടും → reach & engagement ഉയരും.</p>
+    </div>
+
+    <div class="tip">
+      <h2>ടിപ്പ് 5: Don’t Rely on Hashtags</h2>
+      <p>Hashtags automatically views boost ചെയ്യും എന്ന് പലർക്കും തോന്നാം. Instagram CEO Adam Mosseri പറയുന്നത് hashtags direct reach boost ചെയ്യില്ല. 3–5 relevant hashtags മാത്രം ഉപയോഗിക്കുക, SEO captions, watch time, engagement focus ചെയ്യുക. Quality content hashtags ന് മുകളിൽ പ്രധാനമാണ്.</p>
+      <p><strong>എന്തുകൊണ്ട്:</strong> Hashtags content categorize ചെയ്യുന്നു, reach guarantee ചെയ്യില്ല.</p>
+      <p><strong>എങ്ങനെ:</strong> Context-specific hashtags limited ആയി ഉപയോഗിക്കുക. Captions & content quality-ൽ focus ചെയ്യുക.</p>
+      <p><strong>ഫലം:</strong> Reels watch time, saves, engagement ൽ വളരും, random 30 hashtags ൽ അല്ല.</p>
+    </div>
+
+    <div class="highlight">
+      🔑 Need powerful captions & SEO keywords? Follow <a href="https://instagram.com/thejaxxhh" target="_blank">instagram</a> and DM “caption” to get help!
+    </div>
+  </div>
+
+  <footer>
+    Developer – <a href="https://instagram.com/thejaxxhh" target="_blank">@thejaxxhh</a>
+  </footer>
+</div>
+
+<script>
+  const introText = document.getElementById("introText");
+
+  // Step 1: Show "Boostify"
+  introText.textContent = "Boostify";
+
+  // Step 2: After 1.8s, fade out Boostify then replace with "Let's increase●"
+  setTimeout(() => {
+    introText.style.animation = "fadeOut 0.6s ease forwards";
+    setTimeout(() => {
+      introText.innerHTML = "Let's increase<span class='dot'>●</span>";
+      introText.style.animation = "fadeIn 0.8s ease forwards";
+    }, 600);
+  }, 1800);
+
+  // Step 3: Fade out intro and show tips
+  setTimeout(() => {
+    document.getElementById('intro').style.transition = 'opacity 0.8s ease';
+    document.getElementById('intro').style.opacity = '0';
+    setTimeout(() => {
+      document.getElementById('intro').style.display = 'none';
+      document.getElementById('tips-container').style.display = 'block';
+      showTipsOnScroll(); // Activate scroll animation
+    }, 800);
+  }, 4000);
+
+  // Language toggle
+  const enBtn = document.getElementById('englishBtn');
+  const mlBtn = document.getElementById('malayalamBtn');
+  const tipsEn = document.getElementById('tips-en');
+  const tipsMl = document.getElementById('tips-ml');
+
+  enBtn.addEventListener('click', () => {
+    enBtn.classList.add('active');
+    mlBtn.classList.remove('active');
+    tipsEn.style.display = 'block';
+    tipsMl.style.display = 'none';
+  });
+
+  mlBtn.addEventListener('click', () => {
+    mlBtn.classList.add('active');
+    enBtn.classList.remove('active');
+    tipsEn.style.display = 'none';
+    tipsMl.style.display = 'block';
+  });
+
+  // Scroll animation for tips
+  function showTipsOnScroll() {
+    const tips = document.querySelectorAll('.tip');
+    function checkVisible() {
+      const triggerBottom = window.innerHeight * 0.85;
+      tips.forEach(tip => {
+        const rect = tip.getBoundingClientRect();
+        if(rect.top < triggerBottom) {
+          tip.classList.add('visible');
+        }
+      });
+    }
+    window.addEventListener('scroll', checkVisible);
+    checkVisible();
+  }
+</script>
+
+</body>
+</html>
